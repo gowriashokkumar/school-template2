@@ -10,6 +10,11 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  
+  --color-primary: #002855;
+  --color-secondary: #C5A059;
+  --color-tertiary: #F8F9FA;
+  --color-neutral: #333333;
 }
 
 @media (prefers-color-scheme: dark) {

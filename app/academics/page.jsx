@@ -77,7 +77,7 @@ export default function AcademicsPage() {
     <main className="bg-tertiary text-neutral overflow-hidden">
 
       {/* ── HERO ── */}
-      <section className="relative bg-primary overflow-hidden pt-8 pb-20">
+      <section className="relative bg-primary overflow-hidden pt-16 lg:pt-24 pb-20">
         <div className="absolute inset-0">
           <img src="/images/schoolcampus.avif" alt="Campus" className="w-full h-full object-cover opacity-20" />
           <div className="absolute inset-0 bg-gradient-to-r from-primary via-primary/90 to-transparent" />
@@ -131,7 +131,7 @@ export default function AcademicsPage() {
             </motion.div>
 
             {/* Right: cards */}
-            <div className="grid grid-cols-2 gap-4">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               {curriculum.map((item, i) => {
                 const Icon = item.icon;
                 return (
@@ -165,7 +165,7 @@ export default function AcademicsPage() {
           </motion.div>
 
           {/* Stat cards */}
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 mb-14">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-14">
             {excellence.map((item, i) => (
               <motion.div key={i} custom={i} variants={fadeUp} initial="hidden" whileInView="show" viewport={{ once: true }}
                 className="bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-7 text-center hover:bg-white/10 transition-colors duration-300">

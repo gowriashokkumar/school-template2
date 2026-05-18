@@ -22,7 +22,7 @@ export default function GalleryPage() {
   return (
     <main className="bg-[#050505] text-white min-h-screen overflow-hidden selection:bg-secondary selection:text-primary">
       {/* Immersive Hero Section */}
-      <section className="relative min-h-[40vh] flex items-center justify-center overflow-hidden">
+      <section className="relative min-h-[40vh] flex items-center justify-center pt-28 lg:pt-36 pb-16 overflow-hidden">
         <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1510531704581-5b2870972060?q=80&w=2000&auto=format&fit=crop')] bg-cover bg-center opacity-30" />
         <div className="absolute inset-0 bg-gradient-to-b from-[#050505]/10 via-[#050505]/60 to-[#050505]" />
         

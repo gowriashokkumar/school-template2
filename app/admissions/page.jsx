@@ -29,7 +29,7 @@ export default function AdmissionsPage() {
   return (
     <div className="bg-tertiary min-h-screen font-inter text-neutral">
       {/* Hero Section */}
-      <section className="relative bg-primary pt-8 pb-20 overflow-hidden">
+      <section className="relative bg-primary pt-16 lg:pt-24 pb-20 overflow-hidden">
         <div className="absolute top-0 left-0 w-full h-full overflow-hidden z-0">
           <div className="absolute top-[-10%] left-[-10%] w-[40%] h-[60%] bg-secondary/10 blur-[100px] rounded-full"></div>
           <div className="absolute bottom-[-10%] right-[-10%] w-[40%] h-[60%] bg-secondary/10 blur-[100px] rounded-full"></div>

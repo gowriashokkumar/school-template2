@@ -83,7 +83,7 @@ export default function AchievementsPage() {
     <main className="bg-tertiary text-neutral min-h-screen overflow-hidden">
       
       {/* Page Header */}
-      <section className="relative bg-primary pt-8 pb-16 overflow-hidden">
+      <section className="relative bg-primary pt-16 lg:pt-24 pb-16 overflow-hidden">
         <div className="absolute top-0 right-0 w-1/2 h-full bg-gradient-to-l from-[#001736] to-transparent z-0"></div>
         <div className="max-w-7xl mx-auto px-6 relative z-10">
           <div className="flex flex-col md:flex-row justify-between items-end gap-8">

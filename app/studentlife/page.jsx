@@ -97,10 +97,10 @@ export default function StudentLifePage() {
       <section className="py-16 bg-primary text-white overflow-hidden">
         <div className="max-w-7xl mx-auto px-6 mb-16">
           <h2 className="text-3xl md:text-4xl font-bold font-montserrat mb-4">Explore the Campus</h2>
-          <p className="text-white/60 max-w-2xl text-lg">Hover to expand and explore the core pillars of our student life.</p>
+          <p className="text-white/60 max-w-2xl text-lg">Tap or hover to expand and explore the core pillars of our student life.</p>
         </div>
 
-        <div className="max-w-[100rem] mx-auto px-6 h-[600px] flex gap-4">
+        <div className="max-w-[100rem] mx-auto px-6 flex flex-col lg:flex-row gap-4 h-auto lg:h-[600px]">
           {lifePillars.map((pillar) => {
             const isActive = activeHover === pillar.id;
             const Icon = pillar.icon;
@@ -108,8 +108,9 @@ export default function StudentLifePage() {
               <motion.div
                 key={pillar.id}
                 onMouseEnter={() => setActiveHover(pillar.id)}
+                onClick={() => setActiveHover(pillar.id)}
                 className={`relative rounded-[2rem] overflow-hidden cursor-pointer transition-all duration-700 ease-[cubic-bezier(0.25,1,0.5,1)] ${
-                  isActive ? "flex-[4]" : "flex-1"
+                  isActive ? "lg:flex-[4] h-[320px] lg:h-full" : "lg:flex-1 h-[84px] lg:h-full"
                 }`}
               >
                 <img 
@@ -119,14 +120,20 @@ export default function StudentLifePage() {
                 />
                 <div className={`absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/30 to-transparent transition-opacity duration-500 ${isActive ? "opacity-100" : "opacity-80"}`} />
                 
-                <div className="absolute bottom-0 left-0 right-0 p-8 flex flex-col justify-end h-full">
-                  <div className={`w-12 h-12 rounded-full bg-white/20 backdrop-blur-md flex items-center justify-center mb-4 transition-all duration-500 ${isActive ? "scale-100" : "scale-75"}`}>
-                    <Icon size={20} className={isActive ? "text-secondary" : "text-white"} />
+                <div className="absolute inset-0 p-6 sm:p-8 flex flex-col justify-end h-full">
+                  <div className="flex items-center gap-4">
+                    <div className={`w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-white/20 backdrop-blur-md flex items-center justify-center transition-all duration-500 ${isActive ? "scale-100 animate-pulse" : "scale-75"}`}>
+                      <Icon size={20} className={isActive ? "text-secondary" : "text-white"} />
+                    </div>
+                    
+                    <h3 className={`font-montserrat font-bold transition-all duration-500 ${
+                      isActive 
+                        ? "text-xl sm:text-3xl text-white font-extrabold" 
+                        : "text-lg text-white/80 lg:-rotate-90 lg:origin-bottom-left lg:absolute lg:bottom-12 lg:left-10 lg:whitespace-nowrap"
+                    }`}>
+                      {pillar.title}
+                    </h3>
                   </div>
-                  
-                  <h3 className={`font-montserrat font-bold transition-all duration-500 whitespace-nowrap ${isActive ? "text-3xl mb-3" : "text-xl -rotate-90 origin-bottom-left absolute bottom-12 left-10"}`}>
-                    {pillar.title}
-                  </h3>
                   
                   <AnimatePresence>
                     {isActive && (
@@ -135,10 +142,10 @@ export default function StudentLifePage() {
                         animate={{ opacity: 1, height: "auto" }}
                         exit={{ opacity: 0, height: 0 }}
                         transition={{ duration: 0.3 }}
-                        className="overflow-hidden"
+                        className="overflow-hidden mt-3 sm:mt-4 pl-0 lg:pl-14"
                       >
-                        <p className="text-white/80 max-w-md line-clamp-3 text-lg">{pillar.desc}</p>
-                        <button className="mt-6 flex items-center gap-2 text-secondary font-bold text-sm uppercase tracking-wider hover:text-white transition-colors">
+                        <p className="text-white/80 max-w-md line-clamp-3 text-sm sm:text-base md:text-lg leading-relaxed">{pillar.desc}</p>
+                        <button className="mt-4 flex items-center gap-2 text-secondary font-bold text-xs sm:text-sm uppercase tracking-wider hover:text-white transition-colors">
                           Learn More <ChevronRight size={16} />
                         </button>
                       </motion.div>

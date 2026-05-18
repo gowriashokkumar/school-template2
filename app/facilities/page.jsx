@@ -80,7 +80,7 @@ export default function FacilitiesPage() {
     <main className="bg-tertiary text-neutral font-inter min-h-screen">
       
       {/* 1. Hero Section */}
-      <section className="relative min-h-[50vh] flex items-center justify-center pb-16 overflow-hidden bg-[#001736]">
+      <section className="relative min-h-[50vh] flex items-center justify-center pt-28 lg:pt-36 pb-16 overflow-hidden bg-[#001736]">
         {/* Full-width campus image with Gradient overlay */}
         <div className="absolute inset-0">
           <img 
@@ -109,7 +109,7 @@ export default function FacilitiesPage() {
           </motion.div>
 
           {/* Floating Stats Cards using Glassmorphism */}
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-8 max-w-5xl mx-auto">
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 md:gap-8 max-w-5xl mx-auto">
             {[
               { label: "Smart Classrooms", value: "25+" },
               { label: "Modern Labs", value: "10" },

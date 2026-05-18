@@ -33,7 +33,7 @@ export default function AboutPage() {
     <main className="bg-tertiary text-neutral overflow-hidden">
 
       {/* ── HERO ── */}
-      <section className="relative bg-primary pt-8 pb-20 overflow-hidden">
+      <section className="relative bg-primary pt-16 lg:pt-24 pb-20 overflow-hidden">
         <div className="absolute inset-0">
           <img src="/images/schoolcampus.avif" alt="Campus" className="w-full h-full object-cover opacity-15" />
           <div className="absolute inset-0 bg-gradient-to-r from-primary via-primary/95 to-primary/60" />
@@ -141,7 +141,7 @@ export default function AboutPage() {
               {/* Achievements */}
               <div className="bg-white/5 border border-white/10 rounded-2xl p-6">
                 <p className="text-secondary font-bold text-xs tracking-widest uppercase mb-4">Achievements</p>
-                <div className="grid grid-cols-2 gap-4">
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   {[
                     { stat: "25+", label: "Years of Leadership" },
                     { stat: "3×", label: "Best School Award" },
